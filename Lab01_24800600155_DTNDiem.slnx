@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bai03/Bai03.csproj" />
+  <Project Path="Bai_Lam_Quen/Bai_Lam_Quen.csproj" />
+  <Project Path="CT_TroChoi/Bai01_CTTroChoi.csproj" />
+  <Project Path="QL_SinhVien/Bai02_QLSinhVien.csproj" />
+</Solution>
